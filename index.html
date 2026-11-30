@@ -42,9 +42,7 @@
   .door ul li { margin:3px 0; }
 
   .foot { text-align:center; color:var(--faint); font-size:12.5px; margin-top:26px; }
-  .foot.support { margin-top:10px; }
-  .foot.support a { color:var(--gold); text-decoration:none; border-bottom:1px solid rgba(255,211,92,.35); }
-  .foot.support a:hover { border-bottom-color:var(--gold); }
+  .support { justify-content:center; margin-top:14px; }
   @media (max-width:640px){ .doors { grid-template-columns:1fr; } }
 </style>
 </head>
@@ -143,8 +141,11 @@
   </div>
 
   <p class="foot">Everything here runs with no key and no server &mdash; it's all simulation.</p>
-  <p class="foot support">Free, and staying free. If it taught you something, you can
-    <a href="https://ko-fi.com/manasvisharma25166" target="_blank" rel="noopener">buy me a coffee</a>.</p>
+  <p class="support">
+    <span class="st">Free, no ads, no sign-up &mdash; and staying that way. If it teaches you
+    something, you can chip in for the next module.</span>
+    <a class="kofi" href="https://ko-fi.com/manasvisharma25166" target="_blank" rel="noopener"><span class="cup">&#9749;</span> Buy me a coffee</a>
+  </p>
 </div>
 
 <script src="assets/cast.js"></script>

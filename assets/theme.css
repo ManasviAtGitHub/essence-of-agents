@@ -104,3 +104,18 @@ body.reduce svg.nn.wave .nn-edge { animation:none; stroke:#2a5560; }
   .scrub-btn { padding:10px 14px; }
   .scrub-range { height:28px; }
 }
+
+/* ---- end-of-page matter: reactions + an optional support link ----
+   Appears after the content on each module page, so a reader meets it having
+   just finished something. tools/make_gif.mjs hides .endmatter before filming. */
+.endmatter { max-width:820px; margin:34px auto 0; padding:18px 20px 40px; border-top:1px solid var(--line); }
+.endmatter .em-cap { color:var(--faint); font-size:12px; margin:0 0 10px; }
+.support { margin:18px 0 0; display:flex; align-items:center; gap:10px; flex-wrap:wrap;
+           color:var(--faint); font-size:12.5px; }
+.support .st { max-width:48ch; }
+.kofi { display:inline-flex; align-items:center; gap:7px; flex:none; text-decoration:none;
+        font-size:13px; font-weight:600; color:var(--gold); background:rgba(255,211,92,.08);
+        border:1px solid rgba(255,211,92,.38); border-radius:999px; padding:6px 14px; }
+.kofi:hover { background:rgba(255,211,92,.16); border-color:var(--gold); }
+.kofi .cup { font-size:14px; }
+@media (pointer: coarse) { .kofi { padding:9px 16px; } }
